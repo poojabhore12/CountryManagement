@@ -36,3 +36,69 @@
     transform: rotate(360deg);
   }
 }
+
+.country-container, .state-container, .city-container {
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f8f9fa;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+h3, h4, h5 {
+  margin-bottom: 10px;
+}
+
+.add-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.add-btn:hover { background-color: #0056b3; }
+
+.edit-btn {
+  background-color: #ffc107;
+  border: none;
+  padding: 4px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover { background-color: #e0a800; }
+.delete-btn:hover { background-color: #c82333; }
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.data-table th, .data-table td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #e9ecef;
+}
+
+.data-table tr:nth-child(even) {
+  background-color: #f1f3f5;
+}
+
